@@ -1,4 +1,5 @@
 # Enterprise Advanced RAG Assistant
+Features: Incremental indexing, Hybrid Search, MultiQuery, MMR, Parent Retrieval, Re-ranking, Citations, Evaluation.
 
 ## Overview
 
