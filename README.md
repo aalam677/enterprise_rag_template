@@ -201,8 +201,11 @@ Each chunk stores:
 
 ---
 
+**Pls find the recorded video here for the project**
+https://drive.google.com/file/d/1HlvHR-t7EclChsiEiKVvCkV7JLAH7X99/view?usp=drive_link
+
 ## Implemented By
 
-MD Alam, 
+MD Alam, Gupta, Shivani, SINGADI, RASHMI, Prasad, Shreya
 
 Enterprise Advanced Retrieval-Augmented Generation (RAG) Assistant using Streamlit, LangChain, OpenAI GPT-4o, and ChromaDB.
